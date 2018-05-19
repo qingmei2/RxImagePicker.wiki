@@ -32,6 +32,31 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
 
 ## 如何使用
 
+请点击本页面右边 SlideBar中所展示的内容，开始 RxImagePicker的教程,或者点击下方的链接：
+
+- [开发准备](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87)
+   - 1 [添加依赖](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87/#1)
+   - 2 [配置权限](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87/#2)
+- [开始使用](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
+   - 1 [快速实现](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#1)
+     - 1.1 [系统相机和相册](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#1.1)
+     - 1.2 [微信图片选择器](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#1.2)
+     - 1.3 [知乎图片选择器](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#1.3)
+     - 1.4 [自定义图片选择器](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#1.4)
+   - 2 [进阶使用](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2)
+     - [设计思想](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.0)
+     - 2.1 [行为注解](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.1)
+         - 2.1.1 [@Gallery](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.1.1)
+         - 2.1.2 [@Camera](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.1.2)
+     - 2.2 [数据类型注解](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.2)
+         - 2.2.1 [@AsFile](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.2.1)
+         - 2.2.2 [@AsBitmap](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.2.2)
+         - 2.2.3 [@AsUri](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.2.3)
+     - 2.3 [RxImagePicker.Builder](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.4)
+     - 2.4 [ICustomPickerView接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.4)
+     - 2.5 [ICustomPickerConfiguration接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.5)
+     - 2.6 [实现完全自定义UI](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.6)
+
 ## 参考
 
 在 [RxImagePicker](https://github.com/qingmei2/RxImagePicker) 的设计过程中，我参考了很多的三方库，它们源码中优秀的  **设计思想** 或者 **架构设计** ，都给与了我很大的启示，在此深表感谢，感谢诸多开源爱好者前辈们的无私精神：
