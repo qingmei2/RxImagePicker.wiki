@@ -8,22 +8,6 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
 
 [RxImagePicker](https://github.com/qingmei2/RxImagePicker) 更应该做到的是（或者说我心目中一个优秀的架构应该做到的），**灵活** ——无论是UI层还是业务层，一旦和目前项目的需求有了冲突（修改或者添加），开发者考虑的不应该是“这个库实现不了，干脆换一个库吧”或者“不管这个库，我去再单独实现一个”，而是，**基于同一个图片选择框架，修改或者添加对应配置的接口**。
 
-## 特性
-
-### 功能性的支持
-
-- [x] Android Camera拍照 
-- [x] Android 图片选择
-- [x] 以响应式数据流的格式返回数据（支持Observable/Flowable/Single/Maybe）
-- [x] 动态配置响应式数据流的数据类型（File,Bitmap,或是Uri）
-
-### UI的支持
-
-- [x] 系统级别图片选择器
-- [x] 知乎主题图片选择器
-- [x] 微信主题图片选择器
-- [x] 通过 **自定义** 实现对应的接口，展示 **任意式样** 的图片选择器
-
 ## 使用须知
 
 * 框架默认开发者对 [RxJava](https://github.com/ReactiveX/RxJava) 有一定的基础
