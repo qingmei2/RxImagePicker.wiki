@@ -29,3 +29,10 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
 * 框架默认开发者对 [RxJava](https://github.com/ReactiveX/RxJava) 有一定的基础
 * 框架默认开发者对有一定的 **Android** 开发基础
 * 框架本身并没有添加权限相关的代码，使用时需要开发者提前进行 **对应权限的请求处理**
+
+## Libraries
+
+在[RxImagePicker](https://github.com/qingmei2/RxImagePicker) 的设计过程中，我参考了很多的三方库，它们源码中优秀的  **设计思想** 或者 **架构设计** ，都给与了我很大的启示，在此感谢它们，感谢诸多开源爱好者前辈们的无私精神：
+
+* [Retrofit:Type-safe HTTP client for Android and Java by Square, Inc. ](https://github.com/square/retrofit)  
+   Retrofit是聚集了诸多优秀的 **设计模式** 和 **架构思想** 于一身的库，它将复杂多样的 **网络请求** 需求转换成了接口供开发者配置，我认为RxImagePicker也可以这样做。
