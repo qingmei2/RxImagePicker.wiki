@@ -10,14 +10,14 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
 
 ## 特性
 
-#### 功能性的支持
+### 功能性的支持
 
 - [x] Android Camera拍照 
 - [x] Android 图片选择
 - [x] 以响应式数据流的格式返回数据（支持Observable/Flowable/Single/Maybe）
 - [x] 动态配置响应式数据流的数据类型（File,Bitmap,或是Uri）
 
-#### UI的支持
+### UI的支持
 
 - [x] 系统级别图片选择器
 - [x] 知乎主题图片选择器
@@ -34,138 +34,7 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
 
 ### 1.开发准备
 
-#### 1.1 添加依赖
-
-为了保证开发者可以根据不同的需求选择添加不同的依赖，RxImagePicker提供了分层设计。
-
-开发者需要在Module层级的build.gradle文件中 **根据实际需求** 添加如下依赖：
-
-```groovy
-implementation "com.github.qingmei2:rximagepicker:$last_version"	//基础组件
-
-implementation "com.github.qingmei2:rximagepicker_support:$last_version"	//自定义UI层基础组件
-
-implementation "com.github.qingmei2:rximagepicker_support_zhihu:$last_version"     // 知乎图片选择器
-implementation "com.github.qingmei2:rximagepicker_support_wechat:$last_version"    // 微信图片选择器
-```
-
-![last_version](https://api.bintray.com/packages/mq2553299/maven/rximagepicker/images/download.svg)
-
-标签中的内容为RxImagePicker的 **最新版本号** ，请将该 **最新版本号** 代替文中的 **$last_version** 完成依赖，比如：
-
-```
-implementation 'com.github.qingmei2:rximagepicker:0.2.2'
-```
-
-##### 1.1.1 基础组件
-
-基础组件提供了系统级别的拍照和图片选择，当调用接口时，默认会调用 **系统默认** 的 **相机** 或者 **相册**，选择图片后将单张图片返回给开发者进行下一步的处理：
-
-```groovy
-implementation "com.github.qingmei2:rximagepicker:$last_version"
-```
-
-通常来讲，基础组件提供的功能足够满足 **拍照** 和 **相册选择图片** 的功能，只添加基础组件的依赖是一个不错的选择。
-
-##### 1.1.2 UI层组件
-
-UI层的组件提供了自定义图片选择器UI的接口，它是基于 **知乎** 开源的图片选择库 [Matisse](https://github.com/zhihu/Matisse) ，进行了封装和调整的一系列组件。
-
-在部分的App中，图片选择器的UI设计都是独立的，因此开发者可能需要 **额外的图片选择器界面** 展示给用户， 这种情况下，请添加support包的依赖：
-
-```groovy
-implementation "com.github.qingmei2:rximagepicker_support:$last_version"
-```
-
-##### 1.1.3 知乎图片选择器:
-
-[RxImagePicker](https://github.com/qingmei2/RxImagePicker) 为开发者提供了一些 **经典的图片选择器UI** 可供选择，知乎主题风格的选择器就是其中之一，它本身还提供了 **日间模式** 和 **夜间模式** 两种不同的UI, 
-对于个人开发者来讲，这也许是不错的选择：
-
-```groovy
-implementation "com.github.qingmei2:rximagepicker_support_zhihu:$last_version"
-```
-
-效果预览如下:
-
-<div align:left;display:inline;>
-<img width="200" height="360" src="https://github.com/qingmei2/RxImagePicker/blob/master/screenshot/screenshot_zhihu_dracula.png"/>
-<img width="200" height="360" src="https://github.com/qingmei2/RxImagePicker/blob/master/screenshot/screenshot_zhihu_normal.png"/>
-</div>
-
-
-##### 1.1.4 微信图片选择器
-
-除了 **知乎主题** 的UI之外，[RxImagePicker](https://github.com/qingmei2/RxImagePicker) 还提供了 **微信主题** 的图片选择器供开发者参考使用：
-
-```groovy
-implementation "com.github.qingmei2:rximagepicker_support_wechat:$last_version"
-```
-
-效果预览如下:
-
-<div align:left;display:inline;>
-<img width="200" height="360" src="https://github.com/qingmei2/RxImagePicker/blob/master/screenshot/screenshot_wechat.png"/>
-<img width="200" height="360" src="https://github.com/qingmei2/RxImagePicker/blob/master/screenshot/screenshot_wechat_expand.png"/>
-</div>
-
-#### 1.2 权限配置
-
-[RxImagePicker](https://github.com/qingmei2/RxImagePicker) 框架本身并未提供权限的请求配置，因此开发之前，请先在Manifest文件中做出对应的 **权限配置**：
-
-* android.permission.READ_EXTERNAL_STORAGE
-* android.permission.WRITE_EXTERNAL_STORAGE
-
-如果项目的API目标版本 为Android 6.0及以上，在使用RxImagePicker打开相册之前，您还需要在项目中动态添加 **RuntimePermission** 的相关代码。
-
 ### 2.在项目中开始使用
-
-#### 2.1 快速实现
-
-下文将根据不同情境，提供在3~5分钟之内通过[RxImagePicker](https://github.com/qingmei2/RxImagePicker) **快速实现**
-图片选择需求的代码，如果想获取更详细的代码，请参考sample中的代码：
-
-![sample_struct](https://github.com/qingmei2/RxImagePicker/blob/master/screenshot/image_sample_struct.png)
-
-##### 2.1.1 打开系统相机和相册
-
-###### Ⅰ 声明一个接口，并进行基础的配置
-
-```java
-public interface SystemImagePicker {
-
-    @Gallery
-    @AsFile
-    Observable<File> openGallery();
-
-    @Camera
-    @AsBitmap
-    Observable<Bitmap> openCamera();
-}
-```
-
-###### Ⅱ 在Activity的onCreate()方法中实例化SystemImagePicker：
-
-```java
- SystemImagePicker imagePicker = new RxImagePicker.Builder()
-                .with(this)
-                .build()
-                .create(SystemImagePicker.class);
-```
-
-###### Ⅲ 在需要的地方使用SystemImagePicker打开相册或相机：
-
-比如在Button的点击监听回调方法中添加如下代码：
-
-```java
-imagePicker.openGallery()                  
-                .subscribe(new Consumer<File>() {
-                    @Override
-                    public void accept(File file) throws Exception {
-                        // 做您想做的，比如将选取的图片展示在ImageView中
-                    }
-                });
-```
 
 ## 参考
 
