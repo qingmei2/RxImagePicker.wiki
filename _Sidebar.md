@@ -1,3 +1,4 @@
+- [主页](https://github.com/qingmei2/RxImagePicker/wiki)
 - [开发准备](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87)
    - 1 [添加依赖](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87/#1)
    - 2 [配置权限](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87/#2)
