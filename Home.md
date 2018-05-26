@@ -37,6 +37,10 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
      - 2.4 [ICustomPickerConfiguration接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.4)
      - 2.5 [实现完全自定义UI](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.5)
 
+## 其它
+
+* [更新日志](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog)
+
 ## 参考
 
 在 [RxImagePicker](https://github.com/qingmei2/RxImagePicker) 的设计过程中，我参考了很多的三方库，它们源码中优秀的  **设计思想** 或者 **架构设计** ，都给与了我很大的启示，在此深表感谢，感谢诸多开源爱好者前辈们的无私精神：
