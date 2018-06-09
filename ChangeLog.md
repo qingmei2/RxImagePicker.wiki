@@ -1,3 +1,13 @@
+
+<a id="0.4.0"></a>
+## Version：0.4.0 (Update: 2018/6/8)
+
+> 0.4.0的升级调整了API,升级时请注意 **向下兼容警告**
+
+* **Add** : 添加 **Result** 实体类和 **Functions**函数，用于包装选择结果的 **Uri** 以及发送/接收ExtraData。
+* **Refactor** : 重构默认的返回值，目前RxImagePicker默认返回 **Result** 类型的数据(**向下兼容警告!** 请在升级后的代码中，将接口的返回值泛型调整为Result，并在subscribe()中进行对应的处理)。
+* **Update** : 优化Sample，目前，Wechat主题提供了 **发送原图** 的可选项，用于展示如何通过 **Result** 类型的返回值获取额外的数据。
+
 <a id="0.3.0"></a>
 ## Version：0.3.0 (Update: 2018/5/27)
 
@@ -8,12 +18,3 @@
 * **Fix** : 修正了接口方法配置@AsBitmap时，选择视频文件，导致应用崩溃的问题。
 * **Fix** : 修正了接口方法配置@AsFile时，生成本地缓存文件导致程序体积不断变大的问题。
 * **Update** : 优化Sample，移除Java8的 **lambda表达式** 以及 **方法引用** 的代码。
-
-<a id="0.4.0"></a>
-## Version：0.4.0 (Update: 2018/5/27)
-
-> 0.4.0的升级调整了API,升级时请注意 **向下兼容警告**
-
-* **Add** : 添加 **Result** 实体类和 **Functions**函数，用于包装选择结果的 **Uri** 以及发送/接收ExtraData。
-* **Refactor** : 重构默认的返回值，目前RxImagePicker默认返回 **Result** 类型的数据(**向下兼容警告!** 请在升级后的代码中，将接口的返回值泛型调整为Result，并在subscribe()中进行对应的处理)。
-* **Update** : 优化Sample，目前，Wechat主题提供了 **发送原图** 的可选项，用于展示如何通过 **Result** 类型的返回值获取额外的数据。
