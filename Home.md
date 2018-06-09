@@ -39,6 +39,7 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
 
 ## 其它
 
+* [常见问题](https://github.com/qingmei2/RxImagePicker/wiki/常见问题)
 * [更新日志](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog)
 
 ## 参考
