@@ -7,7 +7,7 @@
 * **Add** : 添加 **Result** 实体类和 **Functions**函数，用于包装选择结果的 **Uri** 以及发送/接收ExtraData。
 * **Add** : 微信主题添加 **选择原图** 的扩展数据接口，并更新对应界面的UI,详细使用请参考Sample的微信主题界面。
 * **Refactor** : 重构默认的返回值，目前RxImagePicker默认返回 **Result** 类型的数据(**向下兼容警告!** 请在升级后的代码中，将接口的返回值泛型调整为Result，并在subscribe()中进行对应的处理)。
-* **Refactor** : 重构support库，GlideEngine被恰当地移动到 **微信主题** 和 **知乎主题** 中了。
+* **Refactor** : 现在，GlideEngine被恰当地移动到 **微信主题** 和 **知乎主题** 中了。
 * **Update** : 优化Sample。
 
 <a id="0.3.0"></a>
