@@ -10,6 +10,7 @@
 * **Refactor** : 现在，GlideEngine被恰当地移动到 **微信主题** 和 **知乎主题** 中了。
 * **Update** : 优化Sample。
 
+----
 <a id="0.3.0"></a>
 ## Version：0.3.0 (Update: 2018/5/27)
 
