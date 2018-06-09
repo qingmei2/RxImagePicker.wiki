@@ -19,4 +19,5 @@
      - 2.3 [ICustomPickerView接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.3)
      - 2.4 [ICustomPickerConfiguration接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.4)
      - 2.5 [实现完全自定义UI](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.5)
+     - 2.6 [选择结果Result和扩展数据](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.6)
    - 3 [已废弃API](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#3)
