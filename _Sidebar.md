@@ -1,4 +1,6 @@
 - [主页](https://github.com/qingmei2/RxImagePicker/wiki)
+- [更新日志](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog)
+- [常见问题](https://github.com/qingmei2/RxImagePicker/wiki/常见问题)
 - [开发准备](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87)
    - 1 [添加依赖](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87/#1)
    - 2 [配置权限](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87/#2)
@@ -18,4 +20,3 @@
      - 2.4 [ICustomPickerConfiguration接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.4)
      - 2.5 [实现完全自定义UI](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.5)
    - 3 [已废弃API](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#3)
-- [更新日志](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog)
