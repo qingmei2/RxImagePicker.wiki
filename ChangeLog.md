@@ -20,6 +20,8 @@
 * **Refactor** : **重构了@Gallery和@Camera注解的API**
 * **Update** : 更新Sample代码，现在sample代码展示的是最新版本（2.2.0+）的实现方式。
 
+最新的API使用请参考sample，以及最新版本的[使用文档](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
+
 ----
 
 <a id="2.1.2"></a>
