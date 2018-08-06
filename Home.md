@@ -18,6 +18,9 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
 
 请点击本页面右边 SlideBar中所展示的内容，开始 RxImagePicker的教程,或者点击下方的链接：
 
+- [主页](https://github.com/qingmei2/RxImagePicker/wiki)
+- [更新日志](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog)
+- [常见问题](https://github.com/qingmei2/RxImagePicker/wiki/常见问题)
 - [开发准备](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87)
    - 1 [添加依赖](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87/#1)
    - 2 [配置权限](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%8F%91%E5%87%86%E5%A4%87/#2)
@@ -32,13 +35,12 @@ RxImagePicker的起源请参考我的 [这篇文章](https://www.jianshu.com/p/f
      - 2.1 [行为注解](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.1)
          - 2.1.1 [@Gallery](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.1.1)
          - 2.1.2 [@Camera](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.1.2)
-     - 2.2 [RxImagePicker.Builder](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.2)
-     - 2.3 [ICustomPickerView接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.3)
-     - 2.4 [ICustomPickerConfiguration接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.4)
+     - 2.2 [ICustomPickerView接口](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.2)
+     - 2.3 [【必要参数】Context](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.3)
+     - 2.4 [【可选参数】ICustomPickerConfiguration](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.4)
      - 2.5 [实现完全自定义UI](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.5)
      - 2.6 [选择结果Result和扩展数据](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#2.6)
    - 3 [已废弃API](https://github.com/qingmei2/RxImagePicker/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8/#3)
-
 
 ## 其它
 
