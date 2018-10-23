@@ -7,6 +7,36 @@
 
 请注意，**无论是哪个版本，都可以通过Java代码实现**，详情请参考sample源码。
 
+----
+
+<a id="2.3.0-alpha01"></a>
+## Version：2.3.0-alpha01 (Update: 2018/ 10/ 23)
+
+> `2.3.0-alpha01`版本提供了对`androidX`的迁移支持,Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/).
+
+**如果项目没有迁移`androidX`,请勿升级到该版本！！！**。
+
+* **Refactor** : 迁移依赖包名以支持 [AndroidX](https://developer.android.com/jetpack/androidx/).
+
+### **依赖方式参考：**
+
+如果您的v7包等依赖包`groupId`(即包名前缀)为`com.android.support`,请使用稳定版本2.2.0:
+```groovy
+compile 'com.github.qingmei2:rximagepicker:2.2.0'
+compile 'com.github.qingmei2:rximagepicker_support:2.2.0'
+compile 'com.github.qingmei2:rximagepicker_support_zhihu:2.2.0'
+compile 'com.github.qingmei2:rximagepicker_support_wechat:2.2.0'
+```
+
+如果您的项目已经迁移了AndroidX, 即v7包依赖`groupId`为`androidx.appcompat`，请使用最新版本:
+```GROOVY
+compile 'com.github.qingmei2:rximagepicker:2.3.0-alpha01'
+compile 'com.github.qingmei2:rximagepicker_support:2.3.0-alpha01'
+compile 'com.github.qingmei2:rximagepicker_support_zhihu:2.3.0-alpha01'
+compile 'com.github.qingmei2:rximagepicker_support_wechat:2.3.0-alpha01'
+```
+----
+
 <a id="2.2.0"></a>
 ## Version：2.2.0 (Update: 2018/ 9/ 18)
 
