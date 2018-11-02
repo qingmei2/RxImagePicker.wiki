@@ -8,6 +8,7 @@
 请注意，**无论是哪个版本，都可以通过Java代码实现**，详情请参考sample源码。
 
 ----
+<a id="2.3.0-alpha03"></a>
 ## Version：2.3.0-alpha03 (Update: 2018/ 11/ 2)
 
 > `2.3.0`版本提供了对`androidX`的迁移支持,Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/).
