@@ -13,16 +13,19 @@
 <a id="2.4.1"></a>
 ## Version：2.4.1 (Update: 2019/ 1/ 14)
 
->  `2.4.1` 版本中**部分重构了底层设计及API**, 并同时保持了向下版本（至`v2.3.0`）的兼容。  
-> `2.4.1`版本之后正式提供了对`AndroidX`的迁移支持,Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/).
+>  `2.4.1` 版本中**部分重构了底层设计及API**, 并同时保持了向下版本至`v2.3.0`AndroidX版本的兼容。 
 
 **如果项目没有迁移`AndroidX`,即包名前缀为`com.android.support`,请继续使用稳定版本v2.2.0！！！**
 
 
 * **Feature** : #39 RxImagePicker提供了 **系统相册对文件类型的筛选** 相关接口，详细示例代码请参考[这里](https://github.com/qingmei2/RxImagePicker/blob/2.x/sample/src/main/java/com/qingmei2/sample/system/SystemActivity.kt)
 > 目前支持的类型：Image(仅图片，默认仅展示图片)、Video（仅视频）和Audio（仅音频），三种类型可组合进行筛选；
+* **Pref** : 现在使用`Java`代码，`RxImagePicker#create()`方法不再需要先获取其INSTANCE实例了：
+> Before:   RxImagePicker.INSTANCE.create(XXX.class);  // 先获取静态实例  
+> Now:       RxImagePicker.create(XXX.class);                    //  静态方法
 * **Update** : 更新部分类名，更新Sample代码，现在Sample代码全部由`Kotlin`实现;
 * **Update** : 更新Sample代码相关依赖库的版本;
+
 
 ----
 <a id="2.3.0-alpha03"></a>
