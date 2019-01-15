@@ -1,11 +1,28 @@
-## 分支说明
+## 【重要】版本说明
 
 **RxImagePicker**目前分为2个版本，分别为1.x版本和2.x版本：
 
 *  1.x版本:   Java实现，目前稳定，最新版本号0.4.0；
-*  2.x版本:   Kotlin实现，**接下来会是主要的开发分支**，最新版本号2.2.0；
+*  2.x版本:   Kotlin实现，**接下来会是主要的开发分支**，最新版本号2.4.1；
 
-请注意，**无论是哪个版本，都可以通过Java代码实现**，详情请参考sample源码。
+请注意，**自v2.3.0版本之后，RxImagePicker将主要进行对AndroidX的维护**，Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/).
+
+**如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0**。
+
+----
+<a id="2.4.1"></a>
+## Version：2.4.1 (Update: 2019/ 1/ 14)
+
+>  `2.4.1` 版本中**部分重构了底层设计及API**, 并同时保持了向下版本（至`v2.3.0`）的兼容。  
+> `2.4.1`版本之后正式提供了对`AndroidX`的迁移支持,Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/).
+
+**如果项目没有迁移`AndroidX`,即包名前缀为`com.android.support`,请继续使用稳定版本v2.2.0！！！**
+
+
+* **Feature** : #39 RxImagePicker提供了 **系统相册对文件类型的筛选** 相关接口，详细示例代码请参考[这里](https://github.com/qingmei2/RxImagePicker/blob/2.x/sample/src/main/java/com/qingmei2/sample/system/SystemActivity.kt)
+> 目前支持的类型：Image(仅图片，默认仅展示图片)、Video（仅视频）和Audio（仅音频），三种类型可组合进行筛选；
+* **Update** : 更新部分类名，更新Sample代码，现在Sample代码全部由`Kotlin`实现;
+* **Update** : 更新Sample代码相关依赖库的版本;
 
 ----
 <a id="2.3.0-alpha03"></a>
