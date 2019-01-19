@@ -3,11 +3,25 @@
 **RxImagePicker**目前分为2个版本，分别为1.x版本和2.x版本：
 
 *  1.x版本:   Java实现，目前稳定，最新版本号0.4.0；
-*  2.x版本:   Kotlin实现，**接下来会是主要的开发分支**，最新版本号2.4.1；
+*  2.x版本:   Kotlin实现，**接下来会是主要的开发分支**，最新版本号2.4.2；
 
 请注意，**自v2.3.0版本之后，RxImagePicker将主要进行对AndroidX的维护**，Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/).
 
 **如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0**。
+
+----
+<a id="2.4.2"></a>
+## Version：2.4.2 (Update: 2019/ 1/ 19)
+
+>  `2.4.2` 版本中对 **Zhihu** 和 **Wechat** 主题下的代码进行了对应的更新，**API并未发生变动，请放心升级**。
+
+* **Fix** : [#41 The camera did not open as expected when configuring `capture(true)` ](https://github.com/qingmei2/RxImagePicker/issues/41) ;
+* **Fix** : 修正中文系统下提示文字为英语的问题；
+* **Update** : 更新优化了 **Zhihu** 和 **Wechat** 主题下的部分代码。
+
+### Thanks
+
+感谢 **[guoleifei](https://github.com/guoleifei)** 反馈的2个bug，并贡献对应的解决方案相关代码。
 
 ----
 <a id="2.4.1"></a>
