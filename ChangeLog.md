@@ -16,7 +16,7 @@
 >  `2.5.0` 版本中对 **Zhihu** 和 **Wechat** 主题下的代码进行了对应的更新，版本依赖发生了改变，升级时请注意 **【向下兼容警告】**。
 
 * **Feature** : 为知乎和微信主题的返回结果，增加对应的字段以告知媒体资源的类型（视频、图片、音频），详情请参考 [#61](https://github.com/qingmei2/RxImagePicker/issues/61)
-* **Fix** : 升级了`Glide`最新版本的依赖，尽量保证依赖Glide最新版本的开发者不再需要配置最新的GlideEngine，详情请参考[#56](https://github.com/qingmei2/RxImagePicker/issues/56) 、[#58](https://github.com/qingmei2/RxImagePicker/issues/58) 
+* **Fix** : 升级了`Glide`最新版本的依赖，尽量保证依赖Glide最新版本的开发者不再需要配置最新的GlideEngine，详情请参考[#56](https://github.com/qingmei2/RxImagePicker/issues/56) 、[#58](https://github.com/qingmei2/RxImagePicker/issues/58)， **【向下兼容警告】**，请参考下方的 **版本迁移指南**。 
 
 #### 【2.5.0版本迁移指南】
 
