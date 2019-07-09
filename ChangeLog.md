@@ -1,13 +1,18 @@
-## 【重要】版本说明
+## 版本说明
 
-**RxImagePicker**目前分为2个版本，分别为1.x版本和2.x版本：
+**RxImagePicker**目前分为3个版本：
 
-*  1.x版本:   Java实现，目前稳定，最新版本号0.4.0；
-*  2.x版本:   Kotlin实现，**接下来会是主要的开发分支**，最新版本号2.4.3；
+*  1.x版本(已废弃):   `Java`实现，目前稳定，最新版本号0.4.0；
+*  2.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava2`，最新版本号2.5.0；
+*  3.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava3`，最新版本号3.0.0-alpha01；
 
-请注意，**自v2.3.0版本之后，RxImagePicker将主要进行对AndroidX的维护**，Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/).
+**如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0**，Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/)。
 
-**如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0**。
+----
+<a id="3.0.0-alpha01"></a>
+## Version：3.0.0-alpha01 (Update: 2019/ 7/ 9)
+
+### 文档更新中.......
 
 ----
 <a id="2.5.0"></a>
