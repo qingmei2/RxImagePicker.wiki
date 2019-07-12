@@ -2,7 +2,7 @@
 
 **RxImagePicker**目前分为3个版本：
 
-*  ～1.x版本:   `Java`实现，目前稳定，最新版本号0.4.0；～
+*  ~1.x版本:   `Java`实现，目前稳定，最新版本号0.4.0；~
 *  2.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava2`，最新版本号2.5.0；
 *  3.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava3`，最新版本号3.0.0-alpha01；
 
