@@ -7,7 +7,10 @@
 *  **3.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava3`，最新版本号3.0.0-alpha03；**
 
 ----
-<a id="3.0.0-alpha"></a>
-## Version：3.0.0-alpha (Update: 2019/ 7/ 9)
+<a id="3.0.0-alpha03"></a>
+## Version：3.0.0-alpha03 (Update: 2019/ 7/ 12)
 
-### 文档更新中.......
+## ~Version：3.0.0-alpha02 (Update: 2019/ 7/ 12)~  
+> 版本已更新，请勿依赖.
+## ~Version：3.0.0-alpha01 (Update: 2019/ 7/ 9)~
+> 版本已更新，请勿依赖.
