@@ -6,7 +6,7 @@
 *  2.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava2`，最新版本号2.5.0；
 *  3.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava3`，最新版本号3.0.0-alpha01；
 
-**如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0**，Android官方文档请参考 [这里](https://developer.android.com/jetpack/androidx/)。
+**如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0**，[官方文档链接](https://developer.android.com/jetpack/androidx/)。
 
 > **3.x版本的更新日志请参考 [这里](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog_3.x)**
 
