@@ -18,8 +18,9 @@
 
 > `3.0.0`版本中针对`RxJava3`进行了同步兼容升级，3.x版本的详细 **迁移指南** 参考[这里](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog_3.x/#migrate_guidance).
 
-* Fix：选中图片时可能会导致的bug. [#67](https://github.com/qingmei2/RxImagePicker/issues/67),[#55](https://github.com/qingmei2/RxImagePicker/issues/55) 
-* Fix：依赖知乎或者微信主题时，`app_name`的资源冲突导致显示错误的bug. [#65](https://github.com/qingmei2/RxImagePicker/issues/65) 
+* **Feat**：项目的依赖同步迁移至`RxJava3`.
+* **Fix**：选中图片时可能会导致的bug. [#67](https://github.com/qingmei2/RxImagePicker/issues/67),[#55](https://github.com/qingmei2/RxImagePicker/issues/55) 
+* **Fix**：依赖知乎或者微信主题时，`app_name`的资源冲突导致显示错误的bug. [#65](https://github.com/qingmei2/RxImagePicker/issues/65) 
 * Prefs： 优化sample和项目结构.
 
 感谢 [SunnyQjm](https://github.com/SunnyQjm) 的代码贡献.
