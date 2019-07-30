@@ -3,12 +3,21 @@
 **RxImagePicker**目前分为3个版本：
 
 *  ~1.x版本:   `Java`实现，目前稳定，最新版本号0.4.0；~
-*  2.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava2`，最新版本号2.5.0；
+*  2.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava2`，最新版本号2.5.1；
 *  3.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava3`，最新版本号3.0.0-alpha01；
 
 **如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0**，[官方文档链接](https://developer.android.com/jetpack/androidx/)。
 
 > **3.x版本的更新日志请参考 [这里](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog_3.x)**
+
+----
+<a id="2.5.1"></a>
+## Version：2.5.1 (Update: 2019/ 7/ 30)
+
+>  `2.5.1` 版本中修复了部分已知bug，**API并未发生变动，请放心升级**。
+
+* **Fix**：选中图片时可能会导致的bug. [#67](https://github.com/qingmei2/RxImagePicker/issues/67),[#55](https://github.com/qingmei2/RxImagePicker/issues/55) 
+* **Fix**：依赖知乎或者微信主题时，`app_name`的资源冲突导致显示错误的bug. [#65](https://github.com/qingmei2/RxImagePicker/issues/65) 
 
 ----
 <a id="2.5.0"></a>
