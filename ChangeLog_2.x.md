@@ -3,12 +3,27 @@
 **RxImagePicker**目前分为3个版本：
 
 *  ~1.x版本:   `Java`实现，目前稳定，最新版本号0.4.0；~
-*  2.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava2`，最新版本号2.5.1；
-*  3.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava3`，最新版本号3.0.0-alpha01；
+*  2.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava2`
+*  3.x版本:   `Kotlin`实现，支持`AndroidX`和`RxJava3`
 
-**如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0**，[官方文档链接](https://developer.android.com/jetpack/androidx/)。
+**强烈建议开发者将项目迁移 [AndroidX](https://developer.android.com/jetpack/androidx/) ，库之后的版本只提供对 AndroidX 的支持！**
+
+> 如果项目没有迁移`androidX`,即包名前缀为`com.android.support`,请使用稳定版本v2.2.0。
 
 > **3.x版本的更新日志请参考 [这里](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog_3.x)**
+
+----
+<a id="2.5.2"></a>
+## Version：2.5.2 (Update: 2019/ 11/ 22)
+
+>  `2.5.2` 版本中修复了部分已知bug，**API并未发生变动，请放心升级**。
+
+* **Feature** : 提供了对 Android Q 系统的支持.
+* **Fix**：修复了在Android Q 设备上运行时会导致崩溃的BUG.
+
+### Thanks
+
+感谢 **[cocomikes](https://github.com/cocomikes)** 反馈的bug，并贡献对应的PR。
 
 ----
 <a id="2.5.1"></a>
