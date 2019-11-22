@@ -14,8 +14,6 @@
 <a id="3.0.0"></a>
 ## Version：3.0.0-beta02 (Update: 2019/ 11/ 22)
 
->  `2.5.2` 版本中修复了部分已知bug，**API并未发生变动，请放心升级**。
-
 * **Feature**：项目的依赖同步迁移至`RxJava3`.
 * **Feature** : 提供了对 Android Q 系统的支持.
 * **Fix**：修复了在Android Q 设备上运行时会导致崩溃的BUG.
