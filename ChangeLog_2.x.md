@@ -12,6 +12,15 @@
 > **3.x版本的更新日志请参考 [这里](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog_3.x)**
 
 ----
+<a id="2.5.4"></a>
+## Version：2.5.4 (Update: 2020/ 4/ 21)
+> 2.5.4 版本中修复了部分已知bug，API并未发生变动，请放心升级。
+
+* Fix #85 
+* Fix #84 
+* Update 目前图片选择器相关主题Activity只支持竖屏模式
+
+----
 <a id="2.5.2"></a>
 ## Version：2.5.2 (Update: 2019/ 11/ 22)
 
