@@ -12,6 +12,15 @@
 > **3.x版本的更新日志请参考 [这里](https://github.com/qingmei2/RxImagePicker/wiki/ChangeLog_3.x)**
 
 ----
+<a id="2.5.6"></a>
+## Version：2.5.6 (Update: 2020/ 7/ 7)
+> 2.5.6 版本中增加了视频预览功能，API并未发生变动，请放心升级。
+
+* Feat 增加视频预览功能
+
+感谢 @Vicent9920 的代码贡献。
+
+----
 <a id="2.5.4"></a>
 ## Version：2.5.4 (Update: 2020/ 4/ 21)
 > 2.5.4 版本中修复了部分已知bug，API并未发生变动，请放心升级。
